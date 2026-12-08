@@ -44,3 +44,5 @@ python -m pytest -q
 Чтобы GitHub блокировал слияние при провале проверок, после первого запуска
 укажите `Lint and test` как обязательную проверку в правиле защиты ветки `main`.
 [Документация GitHub о защите веток](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches).
+[![CI](https://github.com/maksmarsiy/gastro-api/actions/workflows/ci.yml/badge.svg)](https://github.com/maksmarsiy/gastro-api/actions/workflows/ci.yml)
+
